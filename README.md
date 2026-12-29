@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # erdos-460-lean
 
 Zero-import Lean 4.37.1 formalization of structural theorems for Erdos Problem #460 (greedy coprime shifts sequence).
